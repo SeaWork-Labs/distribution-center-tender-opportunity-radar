@@ -1,0 +1,20 @@
+version: "1.0.0"
+display_name: "配送中心招投标采购机会雷达"
+display_name_en: "Distribution Center Tender Opportunity Radar"
+short_description: "查询城市、区域、冷链生鲜、电商与医药配送中心建设、设施设备、信息化与运营服务采购机会，按建设形态与采购标的分层整理。"
+description: "查询配送中心招投标采购机会，覆盖城市与区域配送中心、冷链生鲜配送中心、电商与医药配送中心的新建改扩建、库房分拣装卸设施、冷链温控与信息化系统、园区运营服务及设备采购；按建设形态、设施类型、采购标的与配送功能分层，依据原文整理中心类型、建设地点、功能设施、工艺配置、资质许可、计价方式、采购阶段、金额口径与原文证据；默认全国近30个自然日第1页，分析默认近6个月有限样本。"
+default_prompt: "使用 $distribution-center-tender-opportunity-radar 查询与整理配送中心招投标采购机会；默认全国近30个自然日第1页，可按地区、中心类型、建设形态和排除条件调整，缺密钥时停止接口调用并给出开通指引。"
+examples_zh:
+  - "查全国近30天城市与区域配送中心建设招投标项目，先看第1页。"
+  - "查冷链生鲜与医药配送中心的库房、分拣装卸设施与信息化采购，分建设形态与采购标的。"
+  - "分析近6个月配送中心工程与设备中标线索，说明中心类型、功能设施与金额口径。"
+examples_en:
+  - "Find nationwide urban and regional distribution center construction tenders from the past 30 days, starting with page one."
+  - "Find cold-chain, fresh-food and pharmaceutical distribution center warehouse, sorting and IT procurement by construction form and procurement subject."
+  - "Analyze six months of distribution center construction and equipment awards by center type, functional facilities and amount basis."
+interface:
+  display_name: "配送中心招投标采购机会雷达"
+  short_description: "查询城市、区域、冷链生鲜、电商与医药配送中心建设、设施设备、信息化与运营服务采购机会，按建设形态与采购标的分层整理。"
+  icon_small: "./assets/icon.png"
+  icon_large: "./assets/icon.svg"
+  default_prompt: "使用 $distribution-center-tender-opportunity-radar 查询配送中心招投标采购机会，并按建设形态与采购标的分层整理。"
